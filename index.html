@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#526b91">
+  <title>Everyday Memory</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">🧠 <span>Everyday Memory</span></div>
+    <p>Your useful information, in one place.</p>
+  </header>
+  <main>
+    <section class="search-panel">
+      <input id="search" type="search" placeholder="Search saved memories… (carpenter, school, holiday)" aria-label="Search">
+      <div class="chips" id="categoryChips"></div>
+    </section>
+    <section class="quick">
+      <button class="primary" id="openSave">＋ Save something</button>
+      <button class="secondary" id="showAll">All memories</button>
+    </section>
+    <section id="summary" class="summary"></section>
+    <section id="results" class="results"></section>
+  </main>
+
+  <dialog id="saveDialog">
+    <form id="saveForm" method="dialog">
+      <div class="dialog-head"><h2>Save a memory</h2><button type="button" class="icon-btn" id="closeDialog">✕</button></div>
+      <label>Title <input id="title" placeholder="e.g. Grill installer recommendation"></label>
+      <label>Paste message or add notes<textarea id="content" rows="5" placeholder="Paste the WhatsApp message, note, or details here…"></textarea></label>
+      <label>Website link (optional)<input id="url" type="url" placeholder="https://…"></label>
+      <label>Phone number (optional)<input id="phone" inputmode="tel" placeholder="Contact number"></label>
+      <label>Screenshot / image (optional)<input id="image" type="file" accept="image/*"></label>
+      <div id="imagePreview" class="preview"></div>
+      <label>Category
+        <select id="category">
+          <option value="Auto-detect">Auto-detect</option>
+          <option>School</option><option>Home services</option><option>Contacts</option>
+          <option>Events</option><option>Holidays</option><option>Shopping</option>
+          <option>Links</option><option>General</option>
+        </select>
+      </label>
+      <div class="extraction" id="extraction"></div>
+      <div class="actions"><button type="button" class="secondary" id="previewExtract">Extract details</button><button type="submit" class="primary">Save memory</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="detailDialog">
+    <div id="detailBody"></div>
+    <div class="actions"><button id="editItem" class="secondary">Edit</button><button id="deleteItem" class="danger">Delete</button><button id="closeDetail" class="primary">Close</button></div>
+  </dialog>
+  <footer>Prototype 1 · Stored on this device/browser</footer>
+  <script src="app.js"></script>
+</body>
+</html>

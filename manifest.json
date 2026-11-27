@@ -1,0 +1,17 @@
+{
+  "name": "Everyday Memory",
+  "short_name": "Memory",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#526b91",
+  "description": "Save and search useful everyday information",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
