@@ -6,6 +6,10 @@ Features:
 - Simple category suggestions.
 - Basic extraction suggestions for dates, bring/carry items, dress-up requirements, events and holidays.
 - Search across saved content.
+- Assign an optional date to a memory (e.g. a school dress-up day).
+- Home screen defaults to today and shows only memories assigned to today.
+- Choose another date to see that day’s items, or tap “All memories” to remove date filtering.
+- “Nothing planned for this date” appears when the selected date has no saved items.
 - Edit and delete memories.
 - Local storage in your browser using IndexedDB.
 

@@ -14,6 +14,14 @@
     <p>Your useful information, in one place.</p>
   </header>
   <main>
+    <section class="date-panel">
+      <div class="date-title">📅 What is happening on this date?</div>
+      <div class="date-controls">
+        <input id="filterDate" type="date" aria-label="Choose a date to view memories">
+        <button class="secondary" id="todayBtn" type="button">Today</button>
+      </div>
+      <p class="date-hint">Choose a date to see only school events, reminders, and memories for that day.</p>
+    </section>
     <section class="search-panel">
       <input id="search" type="search" placeholder="Search saved memories… (carpenter, school, holiday)" aria-label="Search">
       <div class="chips" id="categoryChips"></div>
@@ -31,6 +39,7 @@
       <div class="dialog-head"><h2>Save a memory</h2><button type="button" class="icon-btn" id="closeDialog">✕</button></div>
       <label>Title <input id="title" placeholder="e.g. Grill installer recommendation"></label>
       <label>Paste message or add notes<textarea id="content" rows="5" placeholder="Paste the WhatsApp message, note, or details here…"></textarea></label>
+      <label>Relevant date (optional)<input id="eventDate" type="date"><small class="field-hint">For school events, dress-up days, holidays, or anything happening on a specific date.</small></label>
       <label>Website link (optional)<input id="url" type="url" placeholder="https://…"></label>
       <label>Phone number (optional)<input id="phone" inputmode="tel" placeholder="Contact number"></label>
       <label>Screenshot / image (optional)<input id="image" type="file" accept="image/*"></label>
