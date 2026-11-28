@@ -27,3 +27,5 @@ Limitations:
 - Images are stored, but OCR (reading text inside screenshots) is not included yet.
 - Extraction is rule-based and intentionally simple; always check suggested dates/details.
 - Reminders/notifications and cloud sync are not included in Prototype 1.
+
+Date logic update: Saved date is recorded separately from the optional event/relevant date. Dates explicitly found in pasted text can be suggested automatically; the user can override the date. The homepage date filter uses the relevant date only.
