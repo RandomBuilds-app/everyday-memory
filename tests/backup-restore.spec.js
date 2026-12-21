@@ -38,7 +38,7 @@ test('save a memory with a photo, back it up, restore it, and display the photo'
   // Use a same-origin page without app scripts so IndexedDB remains accessible.
   await restorePage.goto('http://127.0.0.1:4173/tests/blank.html');
   await restorePage.evaluate(() => new Promise((resolve, reject) => {
-    const req = indexedDB.deleteDatabase('EverydayMemoryDB');
+    const req = indexedDB.deleteDatabase('EverydayMemoryLiveDB');
     req.onsuccess = resolve; req.onerror = () => reject(req.error);
     req.onblocked = () => reject(new Error('Database deletion blocked after closing app page'));
   }));
