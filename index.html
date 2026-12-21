@@ -32,6 +32,22 @@
       <button class="primary" id="openSave">＋ Save something</button>
       <button class="secondary" id="showAll">All memories</button>
     </section>
+    <section class="backup-panel" aria-label="Backup and restore">
+      <button class="secondary" id="backupBtn" type="button">↓ Back up memories</button>
+      <button class="secondary" id="restoreBtn" type="button">↑ Restore backup</button>
+      <input id="restoreFile" type="file" accept=".json,application/json" hidden>
+      <small>Backups include your saved notes and attached photos. Save a fresh backup regularly.</small>
+    </section>
+    <section class="drive-panel" aria-label="Google Drive backup">
+      <div class="drive-heading"><strong>Google Drive backup</strong><span>Cloud copy for a new phone</span></div>
+      <div class="drive-actions">
+        <button class="secondary" id="driveConnect" type="button">Connect Google Drive</button>
+        <button class="secondary" id="driveBackupNow" type="button">Back up now</button>
+        <button class="secondary" id="driveRestore" type="button">Restore from Drive</button>
+      </div>
+      <small id="driveStatus" class="drive-status" role="status">Connect Google Drive to enable cloud backups.</small>
+      <small class="drive-note">Backups are saved in a visible “Everyday Memory Backups” folder in your Drive. Automatic backup runs after changes while the app is open and your Google connection is active.</small>
+    </section>
     <section id="summary" class="summary"></section>
     <section id="results" class="results"></section>
   </main>
@@ -44,7 +60,7 @@
       <label>Event / relevant date (optional)<input id="eventDate" type="date"><small class="field-hint">When a date is mentioned in the pasted text, we may detect it automatically. You can change it here. This is separate from the date you saved the memory.</small></label>
       <label>Website link (optional)<input id="url" type="url" placeholder="https://…"></label>
       <label>Phone number (optional)<input id="phone" inputmode="tel" placeholder="Contact number"></label>
-      <label>Screenshot / image (optional)<input id="image" type="file" accept="image/*"></label>
+      <label>Photos / screenshots (optional)<input id="image" type="file" accept="image/*" multiple><small class="field-hint">You can select several photos now, or add more when editing this memory.</small></label>
       <div id="imagePreview" class="preview"></div>
       <label>Category
         <select id="category">
@@ -64,6 +80,7 @@
     <div class="actions"><button id="editItem" class="secondary">Edit</button><button id="deleteItem" class="danger">Delete</button><button id="closeDetail" class="primary">Close</button></div>
   </dialog>
   <footer>Prototype 1 · Stored on this device/browser</footer>
+  <script src="drive-backup.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
