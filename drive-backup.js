@@ -61,7 +61,7 @@
   try{const folderId=await folder(true),id=await backupFile(folderId,true);if(!id){status('No Everyday Memory backup found in your Drive folder.',true);return}
    const payload=await api('files/'+id+'?alt=media',{},true);
    if(!payload||!Array.isArray(payload.memories))throw Error('The Drive file is not a valid Everyday Memory backup.');
-   if(!confirm('Restore '+payload.memories.length+' memories from Google Drive? Existing memories will be kept. Restoring more than once may create duplicates.'))return;
+   // The shared restore handler displays the single confirmation prompt.
    await window.restoreEverydayMemoryBackup(new File([JSON.stringify(payload)],FILE_NAME,{type:'application/json'}));
    status('Google Drive restore completed. Existing memories were kept.');
   }catch(e){status(e.message||'Could not restore from Google Drive.',true)}
