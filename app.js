@@ -1,4 +1,4 @@
-const DB_NAME='EverydayMemoryDB', STORE='memories';
+const DB_NAME='EverydayMemoryLiveDB', STORE='memories';
 let db, currentCategory='All', selectedId=null, pendingImages=[], existingImages=[], dateFilterEnabled=false, standardSaveSubmit=null;
 const categories=['All','School','Home services','Contacts','Events','Holidays','Shopping','Links','General'];
 const $=id=>document.getElementById(id);
